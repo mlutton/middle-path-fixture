@@ -1,7 +1,9 @@
 # Middle Path fixture
 
-A small repository that the [Middle Path](https://github.com/mlutton/middle-path)
-factory builds against in its own tests and in its fresh-clone run.
+A placeholder for a small repository that the
+[Middle Path](https://github.com/mlutton/middle-path) factory is meant to build
+against, in its own tests and in a fresh-clone run. Middle Path does not use it
+yet.
 
 ## Why it exists
 
